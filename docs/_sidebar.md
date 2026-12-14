@@ -7,3 +7,7 @@
 - UT1 - Hardware y redes
   - [Componentes y periféricos](ut1/hardware.md)
   - [Topologías de red](ut1/redes.md)
+
+- UT2 - SISTEMAS OPERATIVOS
+  - [A22 — Instalación de sistemas operativos](ut2/A22%20-%20Instalaciones.md)
+  
