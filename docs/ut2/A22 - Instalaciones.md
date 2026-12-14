@@ -1,6 +1,6 @@
 # A22 — Instalación de sistemas operativos, controladores y software
 
-**Alumno/a:** _Tu nombre y apellidos_
+**Alumno/a:** Pablo Nicora Sánchez
 **Módulo:** Sistemas Informáticos · UT2
 **Actividad:** A22 (individual)
 
@@ -95,7 +95,7 @@ _(Opcional: añade aquí que existe `eos-update` y `yay -Syu` para paquetes del 
 | Parámetro | Valor |
 | --- | --- |
 | Nombre | `SI-UT2-Windows` |
-| Sistema operativo | _Windows 10 (Tiny10) / Windows 11 Pro_ |
+| Sistema operativo | Windows 10 (Tiny10) / Windows 11 Pro |
 | Disco duro | Dinámico, 75 GB |
 | Memoria RAM | 2500 MB |
 | Memoria de vídeo | 128 MB |
@@ -105,13 +105,13 @@ _(Opcional: añade aquí que existe `eos-update` y `yay -Syu` para paquetes del 
 
 ![Nombre, ISO y tipo de la VM](img/t2-01-vm-nombre-iso.png)
 
-![Memoria RAM 2500 MB](img/t2-02-vm-ram.png)
+![Memoria RAM 2500 MB](img/t1-02-vm-ram.png)
 
 ![Disco dinámico de 75 GB](img/t2-03-vm-disco.png)
 
-![Memoria de vídeo 128 MB](img/t2-04-vm-video.png)
+![Memoria de vídeo 128 MB](img/t1-04-vm-video.png)
 
-![Audio deshabilitado](img/t2-05-vm-audio.png)
+![Audio deshabilitado](img/t1-05-vm-audio.png)
 
 ![MAC refrescada](img/t2-06-vm-mac.png)
 
