@@ -1,6 +1,6 @@
 # A22 — Instalación de sistemas operativos, controladores y software
 
-**Alumno/a:** Pablo Nicora Sánchez
+**Alumno/a:** Pablo Nicora Sánchezgit 
 **Módulo:** Sistemas Informáticos · UT2
 **Actividad:** A22 (individual)
 
