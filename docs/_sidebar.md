@@ -10,4 +10,4 @@
 
 - UT2 - SISTEMAS OPERATIVOS
   - [A22 — Instalación de sistemas operativos](ut2/A22%20-%20Instalaciones.md)
-  
+  - [A251 — Verificación de integridad con hash SHA-256](ut2/a251-hash-verification.md)
