@@ -60,7 +60,7 @@ Get-FileHash -Algorithm SHA256 .\nombre.txt, .\apellido1.txt, .\apellido2.txt |
 ![Hash SHA-256 de mis ficheros originales](img/a251/comando%20para%20generar.png)
 
 *Figura 1. Huellas SHA-256 de `nombre.txt`, `apellido1.txt` y `apellido2.txt` guardadas en `firmas.sha256`.*  
-[Ver imagen](img/a251/comando%20para%20generar.png) 
+[Ver imagen](img/a251/comando%20para%20generar.png) · Ruta: `img/a251/comando para generar.png`
 
 ### 2.4 Resultado
 
@@ -108,9 +108,10 @@ Get-FileHash -Algorithm SHA256 .\nombre.txt, .\apellido1.txt, .\apellido2.txt |
 
 ### 3.4 Captura: hash del compañero comparado
 
+![Verificación de los ficheros recibidos de mi compañero](img/a251/comando%20para%20comprobar.png)
 
 *Figura 2. Comparación de los ficheros recibidos con el `firmas.sha256` de mi compañero/a.*  
-[Ver imagen](img/a251/comando%20para%20comprobar.png) 
+[Ver imagen](img/a251/comando%20para%20comprobar.png) · Ruta: `img/a251/comando para comprobar.png`
 
 ### 3.5 Resultado de la auditoría
 
@@ -142,6 +143,7 @@ Hash calculado sobre el fichero recibido: `1f0a2e1471bc4c7581e3263e139fd93ccaabf
 
 ### 4.2 Captura: hash de Ventoy en la web oficial
 
+![Hash SHA-256 publicado en la web oficial de Ventoy](img/a251/03-ventoy-hash-web.png)
 
 *Figura 3. Huella SHA-256 oficial publicada por el desarrollador.*  
 [Ver imagen](img/a251/03-ventoy-hash-web.png) · Ruta: `img/a251/03-ventoy-hash-web.png`
@@ -161,6 +163,8 @@ Get-FileHash -Algorithm SHA256 .\ventoy-*.zip
 ```
 
 ### 4.4 Captura: hash de Ventoy en PowerShell
+
+![Hash SHA-256 de Ventoy calculado en PowerShell](img/a251/04-ventoy-hash-powershell.png)
 
 *Figura 4. Hash SHA-256 del paquete descargado, calculado con `Get-FileHash`.*  
 [Ver imagen](img/a251/04-ventoy-hash-powershell.png) · Ruta: `img/a251/04-ventoy-hash-powershell.png`
