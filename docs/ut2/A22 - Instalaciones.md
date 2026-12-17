@@ -95,7 +95,7 @@ _(Opcional: añade aquí que existe `eos-update` y `yay -Syu` para paquetes del 
 | Parámetro | Valor |
 | --- | --- |
 | Nombre | `SI-UT2-Windows` |
-| Sistema operativo | Windows 10 (Tiny10) / Windows 11 Pro |
+| Sistema operativo | Windows 10 (Tiny10) |
 | Disco duro | Dinámico, 75 GB |
 | Memoria RAM | 2500 MB |
 | Memoria de vídeo | 128 MB |
